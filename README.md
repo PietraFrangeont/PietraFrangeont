@@ -53,15 +53,6 @@
 
 </div>
 
-### 💻 Níveis de conhecimento
-
-- 🔴 **HTML:** 90%
-- 🔴 **PHP:** 80%
-- 🔴 **JavaScript:** 70%
-- 🔴 **CSS:** 60%
-
----
-
 ## 📬 Redes
 
 <div align="center">

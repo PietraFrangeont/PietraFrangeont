@@ -32,24 +32,33 @@
 
 ---
 
-## 📊 Minhas tecnologias
+## 📊 Estatísticas
 
 <div align="center">
 
-<img src="https://quickchart.io/chart?width=600&height=420&format=png&backgroundColor=%230D1117&c=%7B%22type%22%3A%22doughnut%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22HTML%2090%25%22%2C%22PHP%2080%25%22%2C%22JavaScript%2070%25%22%2C%22CSS%2060%25%22%5D%2C%22datasets%22%3A%5B%7B%22data%22%3A%5B90%2C80%2C70%2C60%5D%2C%22backgroundColor%22%3A%5B%22%23E10600%22%2C%22%23B80D16%22%2C%22%23F04B4B%22%2C%22%237A1118%22%5D%2C%22borderColor%22%3A%22%230D1117%22%2C%22borderWidth%22%3A5%7D%5D%7D%2C%22options%22%3A%7B%22cutout%22%3A%2265%25%22%2C%22plugins%22%3A%7B%22legend%22%3A%7B%22display%22%3Atrue%2C%22position%22%3A%22bottom%22%2C%22labels%22%3A%7B%22color%22%3A%22%23FFFFFF%22%2C%22padding%22%3A20%2C%22font%22%3A%7B%22size%22%3A14%7D%7D%7D%2C%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22MINHAS%20TECNOLOGIAS%22%2C%22color%22%3A%22%23FFFFFF%22%2C%22font%22%3A%7B%22size%22%3A20%7D%7D%7D%7D%7D" alt="Gráfico circular de tecnologias" width="500" />
+<table>
+<tr>
+<td width="50%" align="center" valign="middle">
+
+<img src="https://github-readme-stats.vercel.app/api?username=PietraFrangeont&show_icons=true&theme=dark&bg_color=252536&title_color=E10600&icon_color=E10600&text_color=FFFFFF&hide_border=true" width="100%" />
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+<img src="https://quickchart.io/chart?width=520&height=260&format=png&backgroundColor=%23252536&c=%7B%22type%22%3A%22doughnut%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22HTML%2090%25%22%2C%22PHP%2080%25%22%2C%22JavaScript%2070%25%22%2C%22CSS%2060%25%22%5D%2C%22datasets%22%3A%5B%7B%22data%22%3A%5B90%2C80%2C70%2C60%5D%2C%22backgroundColor%22%3A%5B%22%23E10600%22%2C%22%23FF4B4B%22%2C%22%23B80D16%22%2C%22%237A1118%22%5D%2C%22borderColor%22%3A%22%23252536%22%2C%22borderWidth%22%3A3%7D%5D%7D%2C%22options%22%3A%7B%22responsive%22%3Afalse%2C%22plugins%22%3A%7B%22legend%22%3A%7B%22display%22%3Atrue%2C%22position%22%3A%22left%22%2C%22labels%22%3A%7B%22color%22%3A%22%23FFFFFF%22%2C%22padding%22%3A12%2C%22boxWidth%22%3A10%2C%22font%22%3A%7B%22size%22%3A11%7D%7D%7D%2C%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22MOST%20USED%20LANGUAGES%22%2C%22color%22%3A%22%23E10600%22%2C%22font%22%3A%7B%22size%22%3A14%2C%22weight%22%3A%22bold%22%7D%7D%7D%2C%22cutout%22%3A%2262%25%22%7D%7D" width="100%" alt="Gráfico circular de tecnologias" />
+
+</td>
+</tr>
+</table>
 
 </div>
 
-<div align="center">
+### 💻 Níveis de conhecimento
 
-| Tecnologia | Conhecimento |
-|:---:|:---:|
-| 🔴 HTML | **90%** |
-| 🟥 PHP | **80%** |
-| 🔴 JavaScript | **70%** |
-| 🟥 CSS | **60%** |
-
-</div>
+- 🔴 **HTML:** 90%
+- 🔴 **PHP:** 80%
+- 🔴 **JavaScript:** 70%
+- 🔴 **CSS:** 60%
 
 ---
 

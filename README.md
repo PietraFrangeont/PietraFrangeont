@@ -25,13 +25,18 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,php,mysql,bootstrap,git,github,vscode&theme=dark&perline=9" />
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,bootstrap,git,github,vscode&theme=light&perline=9" alt="Tecnologias" />
-</picture>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 
-<br/><br/>
+<br/>
 
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-6E7681?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 <img src="https://img.shields.io/badge/Portugol-6366F1?style=for-the-badge" alt="Portugol" />
 
 </div>
@@ -51,35 +56,54 @@
 
 <table>
 <tr>
-<td width="50%">
+<td width="33%" align="center" valign="top">
 
 <a href="https://github.com/PietraFrangeont/portifolio2.0">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=PietraFrangeont&repo=portifolio2.0&bg_color=0D1117&title_color=6366F1&icon_color=22D3EE&text_color=E5E7EB&border_color=30363D&border_radius=14" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PietraFrangeont&repo=portifolio2.0&bg_color=FFFFFF&title_color=4F46E5&icon_color=0891B2&text_color=1F2937&border_color=E5E7EB&border_radius=14" width="100%" alt="Projeto portifolio2.0" />
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:6366F1,100:8B5CF6&height=110&section=header&text=Portf%C3%B3lio%202.0&fontSize=28&fontColor=FFFFFF&fontAlignY=50" width="100%" alt="Portfólio 2.0" />
+</a>
+
+<br/>
+
+Segunda versão do meu portfólio pessoal, com meus projetos e informações sobre mim.
+
+<br/><br/>
+
+<a href="https://github.com/PietraFrangeont/portifolio2.0">
+<img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório" />
 </a>
 
 </td>
-<td width="50%">
+<td width="33%" align="center" valign="top">
 
 <a href="https://github.com/PietraFrangeont/pokedex">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=PietraFrangeont&repo=pokedex&bg_color=0D1117&title_color=6366F1&icon_color=22D3EE&text_color=E5E7EB&border_color=30363D&border_radius=14" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PietraFrangeont&repo=pokedex&bg_color=FFFFFF&title_color=4F46E5&icon_color=0891B2&text_color=1F2937&border_color=E5E7EB&border_radius=14" width="100%" alt="Projeto pokedex" />
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:8B5CF6,100:06B6D4&height=110&section=header&text=Pok%C3%A9dex&fontSize=28&fontColor=FFFFFF&fontAlignY=50" width="100%" alt="Pokédex" />
+</a>
+
+<br/>
+
+Pokédex com informações dos Pokémon, feita para praticar o desenvolvimento web.
+
+<br/><br/>
+
+<a href="https://github.com/PietraFrangeont/pokedex">
+<img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório" />
 </a>
 
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+<td width="33%" align="center" valign="top">
 
 <a href="https://github.com/PietraFrangeont/Clone-Itaipu">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=PietraFrangeont&repo=Clone-Itaipu&bg_color=0D1117&title_color=6366F1&icon_color=22D3EE&text_color=E5E7EB&border_color=30363D&border_radius=14" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PietraFrangeont&repo=Clone-Itaipu&bg_color=FFFFFF&title_color=4F46E5&icon_color=0891B2&text_color=1F2937&border_color=E5E7EB&border_radius=14" width="50%" alt="Projeto Clone-Itaipu" />
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:06B6D4,100:22D3EE&height=110&section=header&text=Clone%20Itaipu&fontSize=28&fontColor=FFFFFF&fontAlignY=50" width="100%" alt="Clone Itaipu" />
+</a>
+
+<br/>
+
+Clone do site da Itaipu, criado para praticar layout e estrutura de páginas.
+
+<br/><br/>
+
+<a href="https://github.com/PietraFrangeont/Clone-Itaipu">
+<img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório" />
 </a>
 
 </td>
@@ -97,26 +121,16 @@
 <td width="50%" align="center" valign="middle">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://quickchart.io/chart?v=4&width=520&height=300&backgroundColor=transparent&c=%7Btype%3A%27bar%27%2Cdata%3A%7Blabels%3A%5B%27HTML%27%2C%27PHP%27%2C%27JavaScript%27%2C%27CSS%27%5D%2Cdatasets%3A%5B%7Bdata%3A%5B90%2C80%2C70%2C60%5D%2CbackgroundColor%3A%5B%27%236366F1%27%2C%27%238B5CF6%27%2C%27%2306B6D4%27%2C%27%2322D3EE%27%5D%2CborderRadius%3A8%2CbarThickness%3A24%7D%5D%7D%2Coptions%3A%7BindexAxis%3A%27y%27%2Cscales%3A%7Bx%3A%7Bmin%3A0%2Cmax%3A100%2Cgrid%3A%7Bcolor%3A%27rgba%28128%2C128%2C128%2C0.2%29%27%7D%2Cticks%3A%7Bcolor%3A%27%239CA3AF%27%7D%7D%2Cy%3A%7Bgrid%3A%7Bdisplay%3Afalse%7D%2Cticks%3A%7Bcolor%3A%27%23F3F4F6%27%2Cfont%3A%7Bsize%3A14%2Cweight%3A%27bold%27%7D%7D%7D%7D%2Cplugins%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A%27N%C3%8DVEL%20DE%20DOM%C3%8DNIO%27%2Ccolor%3A%27%236366F1%27%2Cfont%3A%7Bsize%3A16%7D%7D%2Cdatalabels%3A%7Bcolor%3A%27%23fff%27%2Cfont%3A%7Bweight%3A%27bold%27%7D%7D%7D%7D%7D" />
-  <img src="https://quickchart.io/chart?v=4&width=520&height=300&backgroundColor=transparent&c=%7Btype%3A%27bar%27%2Cdata%3A%7Blabels%3A%5B%27HTML%27%2C%27PHP%27%2C%27JavaScript%27%2C%27CSS%27%5D%2Cdatasets%3A%5B%7Bdata%3A%5B90%2C80%2C70%2C60%5D%2CbackgroundColor%3A%5B%27%236366F1%27%2C%27%238B5CF6%27%2C%27%2306B6D4%27%2C%27%2322D3EE%27%5D%2CborderRadius%3A8%2CbarThickness%3A24%7D%5D%7D%2Coptions%3A%7BindexAxis%3A%27y%27%2Cscales%3A%7Bx%3A%7Bmin%3A0%2Cmax%3A100%2Cgrid%3A%7Bcolor%3A%27rgba%28128%2C128%2C128%2C0.2%29%27%7D%2Cticks%3A%7Bcolor%3A%27%236B7280%27%7D%7D%2Cy%3A%7Bgrid%3A%7Bdisplay%3Afalse%7D%2Cticks%3A%7Bcolor%3A%27%23111827%27%2Cfont%3A%7Bsize%3A14%2Cweight%3A%27bold%27%7D%7D%7D%7D%2Cplugins%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A%27N%C3%8DVEL%20DE%20DOM%C3%8DNIO%27%2Ccolor%3A%27%234F46E5%27%2Cfont%3A%7Bsize%3A16%7D%7D%2Cdatalabels%3A%7Bcolor%3A%27%23fff%27%2Cfont%3A%7Bweight%3A%27bold%27%7D%7D%7D%7D%7D" width="100%" alt="Nível de domínio" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PietraFrangeont&layout=donut&langs_count=6&bg_color=0D1117&title_color=6366F1&text_color=E5E7EB&border_color=30363D&border_radius=14&custom_title=Linguagens" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PietraFrangeont&layout=donut&langs_count=6&bg_color=FFFFFF&title_color=4F46E5&text_color=1F2937&border_color=E5E7EB&border_radius=14&custom_title=Linguagens" width="100%" alt="Linguagens mais usadas" />
 </picture>
 
 </td>
 <td width="50%" align="center" valign="middle">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PietraFrangeont&layout=donut&langs_count=6&bg_color=0D1117&title_color=6366F1&text_color=E5E7EB&border_color=30363D&border_radius=14&custom_title=Linguagens" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PietraFrangeont&layout=donut&langs_count=6&bg_color=FFFFFF&title_color=4F46E5&text_color=1F2937&border_color=E5E7EB&border_radius=14&custom_title=Linguagens" width="100%" alt="Linguagens mais usadas" />
-</picture>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center" valign="middle">
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=PietraFrangeont&background=0D1117&ring=6366F1&fire=22D3EE&currStreakLabel=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=6366F1&dates=9CA3AF&border=30363D&border_radius=14" />
-  <img src="https://streak-stats.demolab.com?user=PietraFrangeont&background=FFFFFF&ring=4F46E5&fire=0891B2&currStreakLabel=374151&currStreakNum=111827&sideNums=111827&sideLabels=4F46E5&dates=6B7280&border=E5E7EB&border_radius=14" width="70%" alt="Sequência de contribuições" />
+  <img src="https://streak-stats.demolab.com?user=PietraFrangeont&background=FFFFFF&ring=4F46E5&fire=0891B2&currStreakLabel=374151&currStreakNum=111827&sideNums=111827&sideLabels=4F46E5&dates=6B7280&border=E5E7EB&border_radius=14" width="100%" alt="Sequência de contribuições" />
 </picture>
 
 </td>
@@ -127,7 +141,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:22D3EE&height=2&section=header" width="100%" />
 
-## 🐍 GAME
+## 🐍 Contribuições
 
 <div align="center">
 

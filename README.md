@@ -21,6 +21,7 @@
 <div align="center">
 
 ![HTML5](https://img.shields.io/badge/HTML5-E10600?style=for-the-badge&logo=html5&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-15151E?style=for-the-badge&logo=php&logoColor=E10600)
 ![CSS3](https://img.shields.io/badge/CSS3-15151E?style=for-the-badge&logo=css3&logoColor=E10600)
 ![JavaScript](https://img.shields.io/badge/JavaScript-E10600?style=for-the-badge&logo=javascript&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-15151E?style=for-the-badge&logo=bootstrap&logoColor=E10600)
@@ -30,13 +31,18 @@
 
 ---
 
-## 📊 Linguagens mais utilizadas
+## 📊 Tecnologias e níveis de conhecimento
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PietraFrangeont&layout=donut&theme=dark&hide_border=true&title_color=E10600&bg_color=0D1117&text_color=FFFFFF" alt="Gráfico das linguagens mais utilizadas" />
+<img src="https://quickchart.io/chart?width=650&height=360&backgroundColor=%230D1117&c={type:'bar',data:{labels:['HTML','PHP','JavaScript','CSS'],datasets:[{label:'Nível (%)',data:[90,80,70,60],backgroundColor:['%23E10600','%23B80D16','%23F04B4B','%237A1118'],borderRadius:8}]},options:{indexAxis:'y',plugins:{legend:{display:false},title:{display:true,text:'Minhas tecnologias (%)',color:'white',font:{size:18}}},scales:{x:{min:0,max:100,ticks:{color:'white'},grid:{color:'%23333333'}},y:{ticks:{color:'white'},grid:{display:false}}}}" alt="Gráfico de tecnologias" />
 
 </div>
+
+- **HTML:** 90%
+- **PHP:** 80%
+- **JavaScript:** 70%
+- **CSS:** 60%
 
 ---
 

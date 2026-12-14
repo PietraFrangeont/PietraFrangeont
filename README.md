@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:15151E,50:8B0000,100:E10600&height=230&section=header&text=PIETRA%20FRANGEONT&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Desenvolvimento%20de%20Sistemas%20%7C%20IFPR&descSize=18&descAlignY=62" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3000&pause=900&color=E10600&center=true&vCenter=true&width=620&lines=%F0%9F%8F%81+Sempre+na+busca+da+volta+mais+r%C3%A1pida;%F0%9F%92%BB+Transformando+caf%C3%A9+em+c%C3%B3digo;%F0%9F%9A%80+2%C2%BA+ano+de+Desenvolvimento+de+Sistemas;%F0%9F%8F%8E%EF%B8%8F+Drift+no+c%C3%B3digo%2C+precis%C3%A3o+no+resultado" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3000&pause=900&color=E10600&center=true&vCenter=true&width=620&lines=Estudante+de+Desenvolvimento+de+Sistemas;2%C2%BA+ano+%7C+IFPR;Aprendendo+e+evoluindo+a+cada+projeto;Transformando+caf%C3%A9+em+c%C3%B3digo" alt="Typing SVG" />
 
 <br/>
 
@@ -12,7 +12,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:15151E,50:E10600,100:15151E&height=3&section=header" width="100%" />
 
-## 🏁 Grid de largada
+## 👋 Sobre mim
 
 <table>
 <tr>
@@ -20,8 +20,8 @@
 
 🎓 Estudante de **Desenvolvimento de Sistemas** no **IFPR** (2º ano)<br/>
 📍 Foz do Iguaçu, PR 🇧🇷<br/>
-🏎️ Aprendendo a cada volta e evoluindo a cada projeto<br/>
-🌱 Foco atual: front-end e back-end com **HTML, CSS, JS e PHP**
+🌱 Aprendendo a cada projeto<br/>
+💻 Foco atual: front-end e back-end com **HTML, CSS, JS e PHP**
 
 </td>
 </tr>
@@ -29,7 +29,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:15151E,50:E10600,100:15151E&height=3&section=header" width="100%" />
 
-## 🔧 Garagem de ferramentas
+## 🔧 Habilidades
 
 <div align="center">
 
@@ -39,7 +39,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:15151E,50:E10600,100:15151E&height=3&section=header" width="100%" />
 
-## 📊 Telemetria
+## 📊 Estatísticas
 
 <div align="center">
 
@@ -47,12 +47,12 @@
 <tr>
 <td width="50%" align="center" valign="middle">
 
-<img src="https://github-readme-stats.vercel.app/api?username=PietraFrangeont&show_icons=true&theme=dark&bg_color=15151E&title_color=E10600&icon_color=E10600&text_color=FFFFFF&border_color=E10600&border_radius=14&rank_icon=github&custom_title=Telemetria%20do%20Piloto&include_all_commits=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=PietraFrangeont&show_icons=true&theme=dark&bg_color=15151E&title_color=E10600&icon_color=E10600&text_color=FFFFFF&border_color=E10600&border_radius=14&rank_icon=github&custom_title=Estat%C3%ADsticas%20do%20GitHub&include_all_commits=true" width="100%" />
 
 </td>
 <td width="50%" align="center" valign="middle">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PietraFrangeont&layout=donut&langs_count=6&theme=dark&bg_color=15151E&title_color=E10600&text_color=FFFFFF&border_color=E10600&border_radius=14&custom_title=Setores%20da%20Pista" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PietraFrangeont&layout=donut&langs_count=6&theme=dark&bg_color=15151E&title_color=E10600&text_color=FFFFFF&border_color=E10600&border_radius=14&custom_title=Linguagens%20mais%20usadas" width="100%" />
 
 </td>
 </tr>
@@ -70,13 +70,13 @@
 </tr>
 </table>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PietraFrangeont&bg_color=15151E&color=FFFFFF&line=E10600&point=FFFFFF&area=true&area_color=E10600&hide_border=true&custom_title=Voltas%20por%20dia" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PietraFrangeont&bg_color=15151E&color=FFFFFF&line=E10600&point=FFFFFF&area=true&area_color=E10600&hide_border=true&custom_title=Atividade%20no%20GitHub" width="100%" />
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:15151E,50:E10600,100:15151E&height=3&section=header" width="100%" />
 
-## 📬 Rádio de equipe
+## 📬 Contato
 
 <div align="center">
 

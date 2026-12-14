@@ -25,7 +25,6 @@
 ![CSS3](https://img.shields.io/badge/CSS3-15151E?style=for-the-badge&logo=css3&logoColor=E10600)
 ![JavaScript](https://img.shields.io/badge/JavaScript-E10600?style=for-the-badge&logo=javascript&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-15151E?style=for-the-badge&logo=bootstrap&logoColor=E10600)
-![Git](https://img.shields.io/badge/Git-E10600?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 

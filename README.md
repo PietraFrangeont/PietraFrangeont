@@ -46,9 +46,8 @@
 ## 🌱 Aprendendo agora
 
 - 🔹 Aprofundando **JavaScript** (interação e lógica nas páginas)
-- 🔹 Praticando **PHP** e **MySQL** no back-end
+- 🔹 Praticando **PHP** e **MySQL**
 - 🔹 Criando layouts responsivos com **Bootstrap**
-- 🔹 Versionando meus projetos com **Git e GitHub**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:22D3EE&height=2&section=header" width="100%" />
 
